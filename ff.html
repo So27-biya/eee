@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Special Song 💖</title>
+
+<style>
+       * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* Background slideshow */
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.bg{
+    position:fixed;
+    inset:0;
+    background-size:cover;
+    background-position:center;
+    animation:bgFade 18s infinite;
+    filter:brightness(0.55);
+    z-index:-1;
+    height:100vh;
+}
+
+
+.bg{
+    animation: bgFade 15s infinite; /* 3 images × 5s */
+}
+
+.bg{
+    animation: bgFade 15s infinite;
+}
+
+.bg{
+    animation: bgFade 6s infinite;
+}
+
+@keyframes bgFade{
+    /* Image 1 — 2 seconds */
+    0%, 32%{
+        background-image:url('pic6.jpeg');
+    }
+
+    /* Image 2 — 2 seconds */
+    33%, 65%{
+        background-image:url('pic7.jpeg');
+    }
+
+    /* Image 3 — 2 seconds */
+    66%, 99%{
+        background-image:url('pic8.jpeg');
+    }
+}
+/* Center content */
+.wrapper{
+    text-align:center;
+}
+
+/* Song title box */
+.box{
+    background:rgba(0,0,0,0.55);
+    padding:30px 50px;
+    border-radius:22px;
+    color:#ffb6c1;
+    font-size:2rem;
+    font-weight:600;
+    margin-bottom:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    margin-top: 400px;
+}
+
+/* Marquee styling */
+.marquee-text{
+    width:100%;
+    max-width:420px;
+    margin:auto;
+    font-size:1.5rem;
+    color:red;
+    font-weight:500;
+}
+
+/* Make marquee smooth & slow */
+marquee{
+    scrollamount:2;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<!-- Hidden audio (plays only) -->
+<audio autoplay loop hidden>
+    <source src="videooo.mp3" type="audio/mpeg"></audio>
+
+
+
+<div class="wrapper">
+    <div class="box">
+        🎵 Song for u
+    </div>
+
+    <div class="marquee-text">
+        <marquee behavior="scroll" direction="right">
+            Spending time with you is❤️..
+        </marquee>
+    </div>
+</div>
+
+</body>
+</html>
